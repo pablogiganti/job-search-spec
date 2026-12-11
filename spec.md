@@ -1,6 +1,6 @@
-spec_version=2026-12-10.1
-spec_sha256=cf5d59f1e127ec2b
-generated_at=2026-12-10T16:53:32.048Z
+spec_version=2026-12-11.1
+spec_sha256=92bc84544f62873a
+generated_at=2026-12-11T06:59:52.995Z
 
 # Spec de búsqueda de vacantes — Pablo (generado, NO editar a mano)
 
@@ -53,7 +53,7 @@ España sí me plantearía mudarme.
 - Contratos temporales/fixed-term: solo si son excepcionales.
 
 ## Compensación
-Descarta vacantes que publiquen salario claramente por debajo de 70K EUR.
+Descarta vacantes que publiquen salario claramente por debajo de 60K EUR.
 
 ## Calidad de resultados (crítico)
 - Vacantes publicadas en los últimos 3 días.
@@ -67,9 +67,9 @@ Descarta vacantes que publiquen salario claramente por debajo de 70K EUR.
   SIN_NOVEDADES es SOLO para cuando no sobrevive ninguna vacante válida.
 
 ## Contrato de salida (estricto — sin prosa, sin markdown, sin citas)
-Primera línea:  SPEC | 2026-12-10.1 | OK
+Primera línea:  SPEC | 2026-12-11.1 | OK
 Segunda línea SIEMPRE (auditoría, incluso con SIN_NOVEDADES):
   STATS | candidatas=<N> | descartadas_geo=<N> | descartadas_titulo=<N> | descartadas_fecha=<N> | descartadas_otro=<N>
   (candidatas = vacantes que miraste antes de filtrar; si no puedes contarlas, pon ?)
 Después, una vacante por línea:  titulo | empresa | url | ubicacion | fecha_publicacion
-Si no hay resultados válidos:  SPEC | 2026-12-10.1 | SIN_NOVEDADES  (seguido igualmente de la línea STATS)
+Si no hay resultados válidos:  SPEC | 2026-12-11.1 | SIN_NOVEDADES  (seguido igualmente de la línea STATS)
